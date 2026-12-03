@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sarthak Chougale — Data Analyst | Python · SQL · Power BI</title>
+<meta name="description" content="Data Analyst skilled in Python, SQL, Power BI and ETL. IIT Bombay intern. Projects in healthcare analytics, SQL database design and live dashboards.">
+<style>
+:root{--bg:#f2f4fb;--fg:#12172a;--mut:#4e5875;--card:rgba(255,255,255,.78);--bd:rgba(60,80,200,.18);--ac:#3b5bff;--ac2:#8a4dff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0c14;--fg:#e8ecf6;--mut:#9aa4bd;--card:rgba(20,26,44,.7);--bd:rgba(140,160,255,.2);--ac:#6ea8ff;--ac2:#b07cff}}
+:root[data-theme="dark"]{--bg:#0a0c14;--fg:#e8ecf6;--mut:#9aa4bd;--card:rgba(20,26,44,.7);--bd:rgba(140,160,255,.2);--ac:#6ea8ff;--ac2:#b07cff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,nav{position:relative;z-index:1}
+nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 12px) 5vw 12px;background:var(--card);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd);z-index:5}
+nav div{display:flex;gap:16px;align-items:center;font-size:.9rem;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--mut);text-decoration:none}nav a:hover{color:var(--ac)}
+#th{background:none;border:1px solid var(--bd);color:var(--fg);border-radius:8px;padding:2px 8px;cursor:pointer}
+section{min-height:90vh;padding:110px 5vw 50px;max-width:1100px;margin:auto;display:flex;flex-direction:column;justify-content:center}
+#hero{min-height:100vh}
+h1{font-size:clamp(2.3rem,6.5vw,4.4rem);line-height:1.05;margin:.2em 0}
+h1 span,h2 span{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:0 0 24px}
+p.lead{max-width:640px;color:var(--mut);font-size:1.1rem}
+.tag{display:inline-block;font-size:.78rem;padding:3px 10px;border:1px solid var(--bd);border-radius:99px;color:var(--mut);margin:4px 6px 0 0}
+.tag.g{border-color:#2fb36b;color:#2fb36b}
+.btn{display:inline-block;margin:14px 10px 0 0;padding:11px 22px;border-radius:12px;background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff;text-decoration:none;font-weight:600}
+.btn.o{background:none;border:1px solid var(--ac);color:var(--ac)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:34px;max-width:760px}
+.stats div{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;backdrop-filter:blur(8px)}
+.stats b{display:block;font-size:1.7rem;color:var(--ac)}.stats small{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;perspective:900px}
+.card{background:var(--card);backdrop-filter:blur(10px);border:1px solid var(--bd);border-radius:16px;padding:22px;transition:transform .15s,border-color .2s;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:var(--ac)}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.card p,.card li{color:var(--mut);font-size:.93rem}
+.card p{margin:0 0 8px}
+.card ul{margin:6px 0 10px;padding-left:18px}
+.cs b{color:var(--fg)}
+.flat{transform:none!important}
+.sub{margin:34px 0 14px;font-size:1.15rem;color:var(--mut)}
+.tl{border-left:2px solid var(--bd);padding-left:22px;display:grid;gap:18px}
+.tl small{color:var(--ac);font-weight:600}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+textarea,#q{width:100%;background:var(--bg);color:var(--fg);border:1px solid var(--bd);border-radius:10px;padding:10px;font:inherit;margin:8px 0}
+#out{white-space:pre-wrap;background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:12px;min-height:60px;font-size:.9rem;overflow-x:auto}
+button.btn{border:0;cursor:pointer;font:inherit;font-weight:600}.chip{cursor:pointer;background:none;font:inherit}
+footer{text-align:center;padding:30px;color:var(--mut);font-size:.85rem;position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){.rv{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<nav><b>SC<span style="color:var(--ac)">.</span></b><div><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#fit">Job fit</a><a href="#demo">Live demo</a><a href="#more">GitHub</a><a href="#contact">Contact</a><button id="th" aria-label="Toggle theme">◐</button></div></nav>
+<main>
+<section id="hero">
+  <span class="tag g">● Open to Data Analyst roles</span>
+  <h1>I turn messy data into <span>business-ready insights</span></h1>
+  <p class="lead">Hi, I’m Sarthak Chougale, a Data Analyst (B.Tech, Data Science) skilled in Python, SQL, Advanced Excel and Power BI. I build ETL pipelines, live dashboards and KPI reports. IIT Bombay data analysis intern. Based in Kolhapur, Maharashtra.</p>
+  <div><a class="btn" href="#projects">See my work</a><a class="btn o" href="mailto:Sarthakchougale04@gmail.com">Email me</a><a class="btn o" href="https://github.com/sarthak-chougale" target="_blank" rel="noopener">GitHub ↗</a></div>
+  <div class="stats"><div><b>50,000</b><small>records analysed in cancer EDA</small></div><div><b>9+</b><small>KPI views in live dashboards</small></div><div><b>IIT Bombay</b><small>Data Analyst Intern 2025</small></div><div><b>3</b><small>end-to-end case studies</small></div></div>
+</section>
+
+<section id="projects"><h2 class="rv">Case <span>studies</span></h2>
+  <div class="grid">
+    <div class="card cs rv"><h3>🧬 Cancer Data Analysis</h3><p><b>Problem:</b> Find what drives cancer severity and treatment cost across 10 countries (2015–2024).</p><p><b>Approach:</b> EDA (KDE, histograms, correlation matrices), hypothesis tests (Pearson/Spearman, Kruskal-Wallis, OLS), Random Forest Regression.</p><ul><li>Smoking, genetic risk and treatment cost came out as top predictors.</li><li>Heatmaps exposed treatment-cost gaps between countries.</li></ul><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">Seaborn</span></div>
+    <div class="card cs rv"><h3>🏥 Hospital Database &amp; Data Migration</h3><p><b>Problem:</b> Error-prone Excel system for patients, doctors, appointments and billing.</p><p><b>Approach:</b> Normalized SQL schema with constraints, triggers and views.</p><ul><li>Triggers stop doctor double-booking and past-dated appointments.</li><li>Role-based access control for doctors.</li><li>SQL views automate monthly department revenue reports.</li></ul><span class="tag">SQL</span><span class="tag">Triggers</span><span class="tag">Views</span><span class="tag">Normalization</span></div>
+    <div class="card cs rv"><h3>📡 Live API Data → Real-Time Dashboards</h3><p><b>Problem:</b> Stakeholders needed auto-refreshing global development benchmarks.</p><p><b>Approach:</b> Python ETL pipeline pulling public API data into Power BI with zero-touch refresh.</p><ul><li>9+ KPI views: GDP, trade, health spending, internet access.</li><li>Ranked top and bottom 10 countries in poverty reduction.</li></ul><span class="tag">Python</span><span class="tag">ETL</span><span class="tag">Power BI</span><span class="tag">API</span></div>
+  </div>
+</section>
+
+<section id="experience"><h2 class="rv">Experience &amp; <span>education</span></h2>
+  <div class="tl">
+    <div class="card flat rv"><small>Jun – Sep 2025</small><h3>Data Analyst Intern · IIT Bombay</h3><ul><li>Analysed cognitive rotation datasets using Python.</li><li>Ran EDA and statistical evaluation to find research insights.</li><li>Prepared reports and presentations reviewed by IIT Bombay experts.</li></ul></div>
+    <div class="card flat rv"><small>2022 – 2026</small><h3>B.Tech, Computer Science &amp; Engineering (Data Science)</h3><p>D. Y. Patil College of Engineering and Technology, Kolhapur · CGPA 7.4</p></div>
+  </div>
+</section>
+
+<section id="skills"><h2 class="rv">Tech <span>skills</span></h2>
+  <div class="grid" id="sk"></div>
+  <p class="sub rv">Outside work: stock market analysis &amp; trading, swimming.</p>
+</section>
+
+<section id="fit"><h2 class="rv">Check my <span>fit for your role</span></h2>
+<div class="card flat rv"><p>Paste a job description to see which of my skills match, and the honest gaps.</p><textarea id="jd" rows="6" placeholder="Paste the job description here…"></textarea><button class="btn" id="jdb">Check match</button><div id="jdr"></div></div></section>
+
+<section id="demo"><h2 class="rv">Try it: <span>ask your data</span></h2>
+<div class="card flat rv"><p>A small in-browser demo of my Chat-with-CSV idea. Sample mobile-sales data is loaded (illustrative numbers), or upload your own CSV; it never leaves your browser. The full Python version is on my GitHub.</p><input type="file" id="csv" accept=".csv"><div id="ex"></div><input id="q" placeholder="e.g. total revenue by brand"><button class="btn" id="qb">Ask</button><pre id="out">Ask a question above.</pre></div></section>
+
+<section id="more"><h2 class="rv">More on <span>GitHub</span></h2><div class="grid" id="pg"></div></section>
+
+<section id="contact"><h2 class="rv">Let’s <span>work together</span></h2>
+  <p class="lead rv">Hiring for a data analyst role or have a dataset that needs answers? Reach out.</p>
+  <div><a class="btn" href="mailto:Sarthakchougale04@gmail.com">Sarthakchougale04@gmail.com</a><a class="btn o" href="https://github.com/sarthak-chougale" target="_blank" rel="noopener">GitHub ↗</a></div>
+</section>
+</main>
+<footer>© 2026 Sarthak Chougale · Kolhapur, India</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const P=[
+["Super Store Sales Analysis","Power BI dashboard on sales and profit performance.",["Power BI"],"Super-Store-Sales-analysis_using_Power-bi-"],
+["Chat with PDF","Ask questions to a PDF and get answers from its content.",["Python"],"Chat-with-PDF-"],
+["Chat with CSV","Query CSV data in plain language.",["Python"],"Chat-with-CSV-"],
+["IPL Analysis Web App","Interactive web app for IPL statistics.",["Python","Web App"],"IPL-analysis-web-app"],
+["Indian Census Analysis","SQL analysis of Indian census data.",["SQL"],"Indian-census-analysis-using_sql"],
+["Mobile Sales Dashboard","Dashboard of mobile sales trends and metrics.",["Dashboard"],"Mobile-Sales-Dashboard"]];
+const tilt=a=>{a.addEventListener("pointermove",e=>{const r=a.getBoundingClientRect();a.style.setProperty("--ry",((e.clientX-r.left)/r.width-.5)*10+"deg");a.style.setProperty("--rx",-((e.clientY-r.top)/r.height-.5)*10+"deg")});a.addEventListener("pointerleave",()=>{a.style.setProperty("--rx","0deg");a.style.setProperty("--ry","0deg")})};
+P.forEach(p=>{const a=document.createElement("a");a.className="card rv";a.href="https://github.com/sarthak-chougale/"+p[3];a.target="_blank";a.rel="noopener";a.innerHTML="<h3>"+p[0]+" ↗</h3><p>"+p[1]+"</p>"+p[2].map(t=>'<span class="tag">'+t+"</span>").join("");document.getElementById("pg").appendChild(a)});
+const SK=[["Programming & Querying","Python (Pandas, NumPy) · SQL (Normalization, Views, Triggers) · NoSQL · Git · GitHub"],["Visualization & BI","Power BI · Advanced MS Excel · Matplotlib · Seaborn · Streamlit"],["Analytics","Data Cleaning · EDA · Statistical Analysis · Regression · Hypothesis Testing · Machine Learning (Scikit-learn)"],["Data Engineering & Reporting","ETL & API Pipelines · Workflow Automation · Live Dashboards · KPI Reporting · Data Storytelling · Data Quality & Validation"]];
+SK.forEach(s=>{const d=document.createElement("div");d.className="card rv";d.innerHTML="<h3>"+s[0]+"</h3><p>"+s[1]+"</p>";document.getElementById("sk").appendChild(d)});
+document.querySelectorAll(".card:not(.flat)").forEach(tilt);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("on")}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+
+const HAVE={"Python":/\bpython\b/,"SQL":/\bsql\b|mysql|postgres/,"Power BI":/power\s?bi/,"Excel":/excel|\bmis\b/,"Pandas / NumPy":/pandas|numpy/,"ETL":/\betl\b|data pipeline/,"APIs":/\bapis?\b/,"Dashboards":/dashboard/,"EDA":/\beda\b|exploratory/,"Statistics":/statistic|hypothesis|regression/,"Machine Learning":/machine learning|scikit|\bml\b/,"Streamlit":/streamlit/,"Visualization":/matplotlib|seaborn|visuali/,"NoSQL":/nosql|mongodb/,"Git":/\bgit(hub)?\b/,"KPI Reporting":/\bkpis?\b|reporting/,"Data Cleaning":/data cleaning|data quality|cleansing/};
+const LACK={"Tableau":/tableau/,"AWS":/\baws\b/,"Azure":/azure/,"Spark":/spark/,"Java":/\bjava\b/,"Snowflake":/snowflake/,"Airflow":/airflow/,"Looker":/looker/,"dbt":/\bdbt\b/};
+document.getElementById("jdb").onclick=()=>{const t=document.getElementById("jd").value.toLowerCase(),r=document.getElementById("jdr"),m=Object.keys(HAVE).filter(k=>HAVE[k].test(t)),g=Object.keys(LACK).filter(k=>LACK[k].test(t));
+if(!m.length&&!g.length){r.textContent="No known skills found. Paste a longer job description.";return}
+const s=Math.round(100*m.length/(m.length+g.length)),tg=(a,c)=>a.map(x=>'<span class="tag '+c+'">'+x+'</span>').join("")||"none";
+r.innerHTML='<h3 style="margin:14px 0 6px">Skill match: <span style="color:var(--ac)">'+s+'%</span></h3><p>Matching: '+tg(m,"g")+'</p><p>Not in my toolkit yet: '+tg(g,"")+'</p>'};
+
+const parse=t=>{const L=t.trim().split(/\r?\n/).map(l=>l.split(",").map(x=>x.trim())),h=L[0],r=L.slice(1).filter(x=>x.length==h.length).map(a=>Object.fromEntries(h.map((c,i)=>[c,a[i]]))),n={};h.forEach(c=>n[c]=r.length>0&&r.every(x=>x[c]!==""&&!isNaN(x[c])));return{h,r,n}};
+let sm="brand,region,units,revenue";{const B=["Samsung","Apple","Xiaomi","Realme"],R=["North","South","East","West"],pr=[18,75,14,13];let i=0;B.forEach((b,x)=>R.forEach(g=>{const u=100+(i*37)%90*3;sm+="\n"+b+","+g+","+u+","+Math.round(u*pr[x]/10);i++}))}
+let D=parse(sm);
+const out=document.getElementById("out"),qi=document.getElementById("q");
+const f=(v,a)=>a=="avg"?v.reduce((x,y)=>x+y,0)/v.length:a=="sum"?v.reduce((x,y)=>x+y,0):a=="max"?Math.max(...v):Math.min(...v),fm=x=>Math.round(x*100)/100;
+const ask=q=>{q=q.toLowerCase();const H=D.h;
+if(/column|field/.test(q))return"Columns: "+H.join(", ");
+if(/how many (rows|records)|row count|count rows/.test(q))return D.r.length+" rows";
+const fd=H.map(c=>({c,i:q.indexOf(c.toLowerCase())})).filter(x=>x.i>=0).sort((a,b)=>a.i-b.i).map(x=>x.c),m=fd.find(c=>D.n[c]),gp=fd.find(c=>!D.n[c]);
+const ag=/average|mean|avg/.test(q)?"avg":/total|sum/.test(q)?"sum":/max|highest|best|top|most/.test(q)?"max":/min|lowest|least|worst/.test(q)?"min":null,tp=/\b(top|best)\b/.test(q),N=(q.match(/top (\d+)/)||[0,5])[1];
+if(!m||!ag)return"Try: “total revenue by brand”, “average units by region”, “top 3 brand by revenue”.\nColumns: "+H.join(", ");
+const a=tp?"sum":ag;
+if(!gp)return a+" of "+m+": "+fm(f(D.r.map(r=>+r[m]),a));
+const G={};D.r.forEach(r=>(G[r[gp]]=G[r[gp]]||[]).push(+r[m]));
+const e=Object.entries(G).map(([k,v])=>[k,f(v,a)]).sort((x,y)=>ag=="min"&&!tp?x[1]-y[1]:y[1]-x[1]);
+return a+" of "+m+" by "+gp+":\n"+e.slice(0,tp?+N:99).map(x=>x[0]+": "+fm(x[1])).join("\n")};
+const go=()=>{out.textContent=ask(qi.value)};
+document.getElementById("qb").onclick=go;qi.onkeydown=e=>{if(e.key=="Enter")go()};
+const ex=document.getElementById("ex");["total revenue by brand","average units by region","top 3 brand by revenue","columns"].forEach(s=>{const b=document.createElement("button");b.className="tag chip";b.textContent=s;b.onclick=()=>{qi.value=s;go()};ex.appendChild(b)});
+document.getElementById("csv").onchange=e=>{const fl=e.target.files[0];if(!fl)return;const rd=new FileReader();rd.onload=()=>{try{D=parse(String(rd.result));out.textContent="Loaded "+D.r.length+" rows. Columns: "+D.h.join(", ");ex.innerHTML=""}catch(x){out.textContent="Could not read this CSV."}};rd.readAsText(fl)};
+
+try{
+const cv=document.getElementById("bg"),root=document.documentElement;
+const R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(55,1,.1,100);C.position.z=8;
+const g=new THREE.Group();S.add(g);
+const mA=new THREE.MeshBasicMaterial({wireframe:true,transparent:true,opacity:.45}),mB=new THREE.MeshBasicMaterial({wireframe:true,transparent:true,opacity:.4}),mO=new THREE.MeshBasicMaterial(),mP=new THREE.PointsMaterial({size:.05,transparent:true,opacity:.7});
+const ico=new THREE.Mesh(new THREE.IcosahedronGeometry(2,1),mA),knot=new THREE.Mesh(new THREE.TorusKnotGeometry(.8,.22,100,12),mB);g.add(ico,knot);
+const orbs=[];for(let i=0;i<6;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.16,16,16),mO);g.add(m);orbs.push(m)}
+const N=900,pos=new Float32Array(N*3);for(let i=0;i<N;i++){const r=6+Math.random()*10,t=Math.random()*6.283,u=Math.acos(2*Math.random()-1);pos.set([r*Math.sin(u)*Math.cos(t),r*Math.sin(u)*Math.sin(t),r*Math.cos(u)],i*3)}
+const pgeo=new THREE.BufferGeometry();pgeo.setAttribute("position",new THREE.BufferAttribute(pos,3));const pts=new THREE.Points(pgeo,mP);S.add(pts);
+const col=()=>{const s=getComputedStyle(root),a=s.getPropertyValue("--ac").trim(),b=s.getPropertyValue("--ac2").trim();mA.color.set(a);mB.color.set(b);mO.color.set(b);mP.color.set(a)};col();
+matchMedia("(prefers-color-scheme:dark)").addEventListener("change",()=>setTimeout(col,0));
+document.getElementById("th").onclick=()=>{const d=getComputedStyle(root).getPropertyValue("--bg").trim()==="#0a0c14";root.setAttribute("data-theme",d?"light":"dark");col()};
+const rs=()=>{R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix();g.position.x=innerWidth>800?3:0};rs();addEventListener("resize",rs);
+let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;let t=0;
+(function loop(){requestAnimationFrame(loop);t+=rm?.001:.008;
+const h=document.documentElement.scrollHeight-innerHeight,p=h>0?scrollY/h:0;
+ico.rotation.x=t*.6+p*3;ico.rotation.y=t+p*5;knot.rotation.x=-t;knot.rotation.y=t*.7;
+orbs.forEach((o,i)=>{const a=t*1.2+i*1.047;o.position.set(Math.cos(a)*3.2,Math.sin(a*.8+i)*1.6,Math.sin(a)*3.2)});
+pts.rotation.y=t*.15+p*2;g.rotation.y=p*2.5;
+C.position.x+=((mx*2+Math.sin(p*6.283)*1.5)-C.position.x)*.05;C.position.y+=((-my*1.5-p*2)-C.position.y)*.05;C.lookAt(0,-p*1.5,0);
+R.render(S,C)})();
+}catch(e){console.error("3D unavailable",e)}
+</script>
+</body>
+</html>
